@@ -44,7 +44,7 @@ github.com 저장소 화면에서 `_posts` 폴더 → **Add file → Create new 
 
 - **News:** `index.html`에서 `id="news"` 아래 목록 맨 위에 `<li>`를 추가합니다.
 - **논문·프로젝트:** 기존 `<div class="entry">` 블록을 복사해서 고칩니다.
-- **CV:** `files/SeungBeom_Han_CV.pdf`로 넣은 뒤, 상단 링크 줄(`class="links"`)에 `<a href="files/SeungBeom_Han_CV.pdf">CV</a>`를 추가합니다.
+- **CV:** `files/SeungBeom_Han_CV.pdf`를 같은 이름의 새 파일로 덮어쓰면 됩니다.
 - 고친 뒤 footer의 "Last updated" 날짜를 바꿔 주세요.
 
 ## 로컬 미리보기
