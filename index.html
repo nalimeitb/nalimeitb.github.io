@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SeungBeom Han</title>
+  <meta name="author" content="SeungBeom Han">
+  <meta name="description" content="SeungBeom Han (한승범): undergraduate researcher in human-centric computer vision. 3D human pose, motion, and reconstruction.">
+  <meta property="og:title" content="SeungBeom Han">
+  <meta property="og:description" content="Undergraduate researcher in human-centric computer vision: 3D human pose, motion, and reconstruction.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://nalimeitb.github.io/images/profile.jpg">
+  <meta property="og:url" content="https://nalimeitb.github.io/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+  <nav class="topnav">
+    <a href="./" class="current">Home</a>
+    <a href="blog/">Blog</a>
+  </nav>
+
+  <!-- ===================== Intro ===================== -->
+  <header class="intro">
+    <div class="intro-text">
+      <p class="name">SeungBeom Han <span class="ko">(한승범)</span></p>
+
+      <p>
+        I am a senior undergraduate at <a href="https://www.smu.ac.kr/">Sangmyung University</a> in Seoul,
+        double-majoring in Big Data Convergence and Human-Centered AI.
+        Since December 2026, I have been a winter research intern at the
+        <a href="https://vision.unist.ac.kr/">UNIST Vision and Learning Lab (UVLL)</a>,
+        working with Prof. Seungryul Baek. At Sangmyung, I am the student lead of the GRIT Lab,
+        advised by Prof. Jin Kim.
+      </p>
+      <p>
+        I work on <strong>human-centric computer vision</strong>: recovering and understanding human pose
+        and motion in 3D from the limited information in images and video. In my capstone project
+        <a href="#jerk5">Jerk5</a>, I led a team that built a 3D-vision referee assistant for Olympic
+        weightlifting. Building it showed me that sparse 3D skeletons and strong body priors can smooth
+        away exactly the subtle motions, like a press-out, that decide whether a lift counts.
+        I want to study 3D human representations and priors that keep fine motion and geometric detail
+        while filling in what a limited viewpoint cannot see.
+      </p>
+      <p>
+        I am looking for graduate research opportunities in 3D human vision.
+      </p>
+
+      <p class="links">
+        <a href="mailto:nthinlikeme@gmail.com">Email</a><span class="sep">/</span>
+        <a href="https://github.com/nalimeitb">GitHub</a><span class="sep">/</span>
+        <a href="https://velog.io/@nthinlikeme">velog</a>
+      </p>
+    </div>
+    <div class="intro-photo">
+      <img src="images/profile.jpg" alt="Photo of SeungBeom Han" width="220" height="220">
+    </div>
+  </header>
+
+  <!-- ===================== News ===================== -->
+  <h2 id="news">News</h2>
+  <ul class="news">
+    <li><span class="date">Dec 2026</span><span>Started a winter research internship at <a href="https://vision.unist.ac.kr/">UVLL, UNIST</a> with Prof. Seungryul Baek.</span></li>
+    <li><span class="date">Aug 2026</span><span><a href="#jerk5">Jerk5</a> won the <strong>Grand Prize</strong> at the Capstone Design Competition and the <strong>President's Award</strong> at Sangmyung Finale.</span></li>
+    <li><span class="date">Feb 2026</span><span>Completed NAVER Boostcamp AI Tech (8th cohort, Computer Vision track).</span></li>
+    <li><span class="date">Dec 2024</span><span>Received the NIA President's Award (Excellence) at the Data + AI Creator Camp.</span></li>
+    <li><span class="date">Nov 2024</span><span>First-author paper on automated CrossFit video verification accepted to <em>The Korea Journal of BigData</em>.</span></li>
+  </ul>
+
+  <!-- ===================== Publications ===================== -->
+  <h2 id="publications">Publications</h2>
+
+  <div class="entry">
+    <div class="thumb"><img src="images/crossfit.jpg" alt="Landmark coordinate and joint-angle signals used for counting deadlift repetitions" loading="lazy"></div>
+    <div class="body">
+      <a class="title" href="https://doi.org/10.36498/kbigdt.2024.9.2.109">Automation Model Design and Application for the Online Qualification of CrossFit Games based on MediaPipe</a>
+      <div class="meta"><strong>Seung-Beom Han</strong>, Seong-Ryeong Jeong, Jin Kim</div>
+      <div class="meta"><span class="venue">The Korea Journal of BigData</span>, 9(2):109–122, 2024 (KCI)</div>
+      <div class="meta links-row">
+        <a href="https://doi.org/10.36498/kbigdt.2024.9.2.109">paper</a><span class="sep">/</span>
+        <details>
+          <summary>abstract</summary>
+          <div class="abstract">
+            This paper proposes a model that can automatically detect the number of repetitions and a platform to
+            verify the accuracy of operation and repetition count in the CrossFit Games qualification and
+            quarterfinal online video screenings. Despite the popularity of CrossFit and the increasing number of
+            participants, the current screening method presents fairness issues. To address this, we developed an
+            algorithm to classify and count movements using Human Pose Estimation technology. Using the MediaPipe
+            technique, body landmarks are extracted from each frame, and specific exercises are recognized by
+            analyzing these landmarks. Once the movements are classified, the repetition count is determined based
+            on changes in landmark coordinates. This study is expected to contribute to the popularization of
+            CrossFit by increasing the reliability of the CrossFit screening process.
+          </div>
+        </details><span class="sep">/</span>
+        <details>
+          <summary>bibtex</summary>
+<pre class="bibtex">@article{han2024crossfit,
+  title   = {Automation Model Design and Application for the Online
+             Qualification of CrossFit Games based on MediaPipe},
+  author  = {Han, Seung-Beom and Jeong, Seong-Ryeong and Kim, Jin},
+  journal = {The Korea Journal of BigData},
+  volume  = {9},
+  number  = {2},
+  pages   = {109--122},
+  year    = {2024},
+  doi     = {10.36498/kbigdt.2024.9.2.109}
+}</pre>
+        </details>
+      </div>
+      <p>
+        Classifies three foundational CrossFit movements (deadlift, air squat, shoulder press) from MediaPipe
+        body landmarks and counts repetitions from landmark coordinates and joint angles, to automate the
+        review of video submissions for the CrossFit Games online qualifiers.
+      </p>
+    </div>
+  </div>
+
+  <!-- ===================== Projects ===================== -->
+  <h2 id="projects">Projects</h2>
+
+  <div class="entry highlight" id="jerk5">
+    <div class="thumb"><img src="images/jerk5.jpg" alt="Predicted SMPL-X body of a lifter in the overhead position, front and side views" loading="lazy"></div>
+    <div class="body">
+      <a class="title" href="https://github.com/TeamJerk5/Jerk5">Jerk5: 3D-Vision AI Referee Assistant for Olympic Weightlifting</a>
+      <div class="meta"><span class="venue">Graduation Capstone, Sangmyung University</span>, 2026 · Team lead (5 members)</div>
+      <div class="meta"><a href="https://github.com/TeamJerk5/Jerk5">code</a></div>
+      <p>
+        A video-based assistant that judges success or failure of snatch and clean &amp; jerk attempts.
+      </p>
+      <ul>
+        <li>Built the 3D skeleton pipeline on Neural Localizer Fields (NLF). Replacing 2D-to-3D lifting with direct 3D estimation preserved a 2–3× larger depth range in failed lifts, keeping the elbow and wrist motion that decides a press-out.</li>
+        <li>Fused 17 body joints and 2 barbell endpoints (YOLO + CoTracker3) into a 19-node spatio-temporal graph, with shoulder-based pixel-to-meter scaling.</li>
+        <li>Pre-trained ST-GCN++ with HiCLR self-supervised learning on 1,844 competition clips, then fine-tuned with five-fold cross-validation; ran backbone and motion-feature ablations.</li>
+        <li>Rendered the predicted SMPL-X bodies with 3D Gaussian splatting from front and side views for qualitative inspection of motion.</li>
+      </ul>
+      <div class="result"><strong>Results</strong> (five-fold mean): Macro-F1 0.961 / accuracy 0.964 (snatch); Macro-F1 0.918 / accuracy 0.925 (clean &amp; jerk).</div>
+      <div class="award">Grand Prize, Capstone Design Competition · President's Award, Sangmyung Finale (2026)</div>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="thumb"><img src="images/headneck.jpg" alt="Head and neck CT viewer with segmentation overlays and a 3D surface rendering" loading="lazy"></div>
+    <div class="body">
+      <a class="title" href="https://github.com/boostcampaitech8/pro-cv-finalproject-cv-13">Head &amp; Neck CT Segmentation and 3D Visualization</a>
+      <div class="meta"><span class="venue">NAVER Boostcamp AI Tech, Final Project</span>, 2026 · Team of 5</div>
+      <div class="meta"><a href="https://github.com/boostcampaitech8/pro-cv-finalproject-cv-13">code</a></div>
+      <ul>
+        <li>Developed a residual-encoder nnU-Net pipeline with morphological post-processing for tumor segmentation in head-and-neck CT; reached a tumor Dice of 0.76 after label integration.</li>
+        <li>Integrated segmentation outputs and estimated nerve paths into 2D/3D web views for inspecting tumor–nerve relationships in a research prototype.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="minor">Other projects</h3>
+  <ul class="plain">
+    <li>
+      <strong>Hand Bone Semantic Segmentation</strong> (NAVER Boostcamp AI Tech team competition, 2025).
+      PyTorch training, validation and inference pipeline for multi-class segmentation;
+      <strong>3rd place</strong> on the final leaderboard (Dice 0.9768).
+      [<a href="https://github.com/boostcampaitech8/pro-cv-semanticsegmentation-cv-13">code</a>]
+    </li>
+  </ul>
+
+  <!-- ===================== Research experience ===================== -->
+  <h2 id="experience">Research Experience</h2>
+  <div class="row">
+    <div class="row-head">
+      <span><strong><a href="https://vision.unist.ac.kr/">UNIST Vision and Learning Lab (UVLL)</a></strong>, UNIST</span>
+      <span class="when">Dec. 2026 – present</span>
+    </div>
+    <div class="sub">Winter Research Intern · Advisor: Prof. Seungryul Baek</div>
+  </div>
+  <div class="row">
+    <div class="row-head">
+      <span><strong>GRIT Lab</strong> (Big Data Research Group), Sangmyung University</span>
+      <span class="when">Mar. 2024 – present</span>
+    </div>
+    <div class="sub">Student Lead · Advisor: Prof. Jin Kim</div>
+    <ul>
+      <li>Conducted first-author research on automated CrossFit video verification through the Sangmyung Undergraduate Research Program (SM-URP, 2024), from data collection and model design to the published manuscript.</li>
+      <li>Organize computer vision and machine learning paper-reading seminars and study groups.</li>
+    </ul>
+  </div>
+  <div class="row">
+    <div class="row-head">
+      <span><strong>Information Security Lab</strong>, Sangmyung University</span>
+      <span class="when">2022 – 2023</span>
+    </div>
+    <div class="sub">Undergraduate Research Assistant</div>
+    <ul>
+      <li>Studied data privacy, cryptography, and neural-network-based anomaly detection.</li>
+      <li>Participated in four national R&amp;D projects as a student researcher:
+        <ul>
+          <li>Privacy-Preserving Range Counting for Large-Scale IoT Data (ETRI, 2023)</li>
+          <li>Analysis of Network-Separation Policies in Major Foreign Countries and Improvement Strategies (NSR, 2023)</li>
+          <li>Data Protection for Publicly Shared User Data Using Neural Networks (ETRI, 2022)</li>
+          <li>In-depth Analysis of Key Future Information Security Technologies (NSR, 2022)</li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ===================== Education ===================== -->
+  <h2 id="education">Education</h2>
+  <div class="row">
+    <div class="row-head">
+      <span><strong>Sangmyung University</strong>, Seoul, Korea</span>
+      <span class="when">Mar. 2022 – Aug. 2027 (expected)</span>
+    </div>
+    <div class="sub">B.S. in Big Data Convergence &amp; Human-Centered AI (Double Major) · GPA 4.22 / 4.5</div>
+  </div>
+  <div class="row">
+    <div class="row-head">
+      <span><strong>NAVER Boostcamp AI Tech</strong>, 8th cohort</span>
+      <span class="when">Sep. 2025 – Feb. 2026</span>
+    </div>
+    <div class="sub">Computer Vision track: intensive training in deep learning, computer vision, and ML engineering</div>
+  </div>
+
+  <!-- ===================== Honors ===================== -->
+  <h2 id="honors">Honors, Awards &amp; Scholarships</h2>
+  <ul class="awards">
+    <li><span><strong>President's Award</strong>, Sangmyung Finale, Sangmyung University</span><span class="when">Aug. 2026</span></li>
+    <li><span><strong>Grand Prize</strong>, Capstone Design Competition, Sangmyung University<span class="note">Team Jerk5</span></span><span class="when">Aug. 2026</span></li>
+    <li><span><strong>Excellence Award</strong>, Altair Club Support Program<span class="note">First place among data-analysis teams, Team GRIT</span></span><span class="when">Dec. 2024</span></li>
+    <li><span><strong>NIA President's Award (Excellence)</strong>, Data + AI Creator Camp (NIA / MSIT)</span><span class="when">Dec. 2024</span></li>
+    <li><span><strong>Chair's Award (Excellence)</strong>, Co-Data Station (COSS / MOE)</span><span class="when">Nov. 2024</span></li>
+    <li><span><strong>DB Kim Jun-Ki Foundation Scholarship</strong></span><span class="when">Fall 2024</span></li>
+    <li><span><strong>Departmental Scholarship</strong>, Sangmyung University</span><span class="when">2022, 2023</span></li>
+    <li><span><strong>Chair's Award (Excellence)</strong>, Financial Security Institute Camp</span><span class="when">Aug. 2022</span></li>
+  </ul>
+
+  <footer>
+    Last updated: Dec. 2026 · Layout inspired by <a href="https://jonbarron.info/">Jon Barron's website</a>.
+  </footer>
+
+</div>
+</body>
+</html>

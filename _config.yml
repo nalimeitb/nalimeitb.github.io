@@ -1,0 +1,35 @@
+# Jekyll settings for GitHub Pages.
+# The homepage (index.html) has no front matter, so Jekyll copies it unchanged.
+# Only the blog (blog/, _posts/) is built from these settings.
+
+title: SeungBeom Han
+description: Notes on computer vision, papers, and what I'm learning.
+author: SeungBeom Han
+lang: ko
+url: "https://nalimeitb.github.io"
+baseurl: ""
+timezone: Asia/Seoul
+
+permalink: /blog/:year/:month/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-feed
+feed:
+  path: blog/feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      math: true
+
+exclude:
+  - README.md
