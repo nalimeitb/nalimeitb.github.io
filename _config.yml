@@ -1,7 +1,6 @@
-# Jekyll settings. The site is built by .github/workflows/pages.yml (GitHub Actions).
+# Jekyll settings for GitHub Pages.
 # The homepage (index.html) has no front matter, so Jekyll copies it unchanged.
 # Only the blog (blog/, _posts/) is built from these settings.
-# _plugins/latex_math.rb lets posts use LaTeX math as in Overleaf.
 
 title: SeungBeom Han
 description: Notes on computer vision, papers, and what I'm learning.
@@ -34,6 +33,3 @@ defaults:
 
 exclude:
   - README.md
-  - Gemfile
-  - Gemfile.lock
-  - vendor
